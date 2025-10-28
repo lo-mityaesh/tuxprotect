@@ -1,0 +1,6 @@
+[Desktop Entry]
+Type=Application
+Name=Tux Protect Indicator
+Exec=/usr/bin/tuxprotect-gui.sh
+Comment=Displays the status of Tux Protect network filter
+X-GNOME-Autostart-enabled=true
